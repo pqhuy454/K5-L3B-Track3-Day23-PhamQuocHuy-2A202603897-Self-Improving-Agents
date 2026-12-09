@@ -1,8 +1,8 @@
 {
-  "target_cluster": "_(điền)_",
-  "hypothesis": "_(điền)_",
-  "lesson": "_(điền)_",
-  "evidence_task_ids": [],
-  "predicted_delta_pp": null,
-  "predicted_token_change_pct": null
+  "target_cluster": "dedupe:edge_order",
+  "hypothesis": "Model uses sorted(set(items)), which loses the first-occurrence encounter order required by the issue and crashes on list items (see tasks/dev/dev-dedupe-0ca8583033/issue.md and src/minilib.py).",
+  "lesson": "Keep the first occurrence of each item in encounter order; do not sort. Items may be lists (unhashable), so avoid set(). Apply reverse after deduplication and drop the configured sentinel.",
+  "evidence_task_ids": ["dev-dedupe-0ca8583033", "dev-dedupe-8b4a15e2ea", "dev-dedupe-d3da4beb4a"],
+  "predicted_delta_pp": 10,
+  "predicted_token_change_pct": 12
 }
